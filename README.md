@@ -7,9 +7,11 @@
 <p align="center">
 Ontologically evil genderless animal / Lesbian / Pro-Kink / Pro-Fiction /
 If you're a bioessentialist or a christian moralist I'll probably make fun of you
+</p>
 
+<p align="center">
 I like Madoka, Pokemon, Touhou, Made in Abyss, my lil sis (found incest) (very cool and hot :3)
-<br> Also a fan of mlp, saya no uta, voice synth (miku, teto, etc), 2000-2010s internet stuff, anime girls, furries.</br>
+Also a fan of mlp, saya no uta, voice synth (miku, teto, etc), 2000-2010s internet stuff, anime girls, furries.
 
 I'm open to talking about absolutely anything
 Feel free to copy my skins or be inspired by them
