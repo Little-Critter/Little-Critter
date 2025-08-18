@@ -4,6 +4,7 @@
   <img height="300" src="https://cdn.donmai.us/original/da/f1/__akemi_homura_and_kaname_madoka_mahou_shoujo_madoka_magica_and_2_more__daf18ebe976b869d62e4700a8f273373.gif"/>
 </a>
 
+<p align="center">
 Ontologically evil genderless animal / Lesbian / Pro-Kink / Pro-Fiction /
 If you're a bioessentialist or a christian moralist I'll probably make fun of you
 
@@ -12,7 +13,7 @@ I like Madoka, Pokemon, Touhou, Made in Abyss, my lil sis (found incest) (very c
 
 I'm open to talking about absolutely anything
 Feel free to copy my skins or be inspired by them
-
+</p>
 
 <p align="center">
   
