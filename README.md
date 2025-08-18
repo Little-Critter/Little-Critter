@@ -1,7 +1,7 @@
 ## Good morning to you, and those like you
 <p align="center">
-  <a href="https://danbooru.donmai.us/posts/2246731?">
-  <img height="300" src="https://cdn.donmai.us/original/da/f1/__akemi_homura_and_kaname_madoka_mahou_shoujo_madoka_magica_and_2_more__daf18ebe976b869d62e4700a8f273373.gif"/>
+  <a href="https://danbooru.donmai.us/posts/2129147">
+  <img height="300" src="https://cdn.donmai.us/original/4b/1e/__miki_sayaka_and_sakura_kyoko_mahou_shoujo_madoka_magica_and_1_more_drawn_by_fumiko_mesushi__4b1ec9f6306eb4a586438b8322329934.gif/>
 </a>
 
 <p align="center">
