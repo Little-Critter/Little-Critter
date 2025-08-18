@@ -16,7 +16,9 @@ Also a fan of mlp, saya no uta, voice synth (miku, teto, etc), 2000-2010s intern
 
 <p align="center">
 I'm open to talking about absolutely anything
-  
+</p>
+
+<p align="center">  
 Feel free to copy my skins or be inspired by them
 </p>
 
