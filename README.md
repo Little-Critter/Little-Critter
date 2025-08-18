@@ -1,4 +1,4 @@
-## Good morning to you, and those like you
+## <i>Good morning to you, and those like you.</i>
 <p align="center">
   <a href="https://danbooru.donmai.us/posts/2129147">
   <img height="300" src="https://cdn.donmai.us/original/4b/1e/__miki_sayaka_and_sakura_kyoko_mahou_shoujo_madoka_magica_and_1_more_drawn_by_fumiko_mesushi__4b1ec9f6306eb4a586438b8322329934.gif"/>
