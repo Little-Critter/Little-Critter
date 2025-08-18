@@ -1,16 +1,19 @@
-## Hi there 👋
+## Good morning to you, and those like you
+<p align="center">
+  <a href="https://danbooru.donmai.us/posts/2246731?">
+  <img height="300" src="https://cdn.donmai.us/original/da/f1/__akemi_homura_and_kaname_madoka_mahou_shoujo_madoka_magica_and_2_more__daf18ebe976b869d62e4700a8f273373.gif"/>
+</a>
 
-<!--
-**Little-Critter/Little-Critter** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ontologically evil genderless animal / Lesbian / Pro-Kink / Pro-Fiction /
+If you're a bioessentialist or a christian moralist I'll probably make fun of you
 
-Here are some ideas to get you started:
+I like Madoka, Pokemon, Touhou, Made in Abyss, my lil sis (found incest) (very cool and hot :3)
+<br> Also a fan of mlp, saya no uta, voice synth (miku, teto, etc), 2000-2010s internet stuff, anime girls, furries.</br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm open to talking about absolutely anything
+Feel free to copy my skins or be inspired by them
+
+
+<p align="center">
+  
+<img src="https://adriansblinkiecollection.neocities.org/b/stamps/piracyisCOOL.gif" alt="stamp0"/>
