@@ -10,6 +10,10 @@ If you're a bioessentialist or a christian moralist I'll probably make fun of yo
 </p>
 
 <p align="center">
+<img src="https://biscuit.crd.co/assets/images/gallery85/9fb40e2d.gif?v=cc1c6dfa" alt="divider0"/>
+</p>
+
+<p align="center">
 I like Madoka, Pokemon, Touhou, Made in Abyss, my lil sis (found incest) (very cool and hot :3)
 Also a fan of mlp, saya no uta, voice synth (miku, teto, etc), 2000-2010s internet stuff, anime girls, furries.
 </p>
@@ -31,7 +35,8 @@ Feel free to copy my skins or be inspired by them
 </p>
 
 <p align="center">
-<img src="https://adriansblinkiecollection.neocities.org/stamps/d1.gif" alt="pixel0"/>
+<img src="![Uploading image.png…]()
+" alt="pixel0"/>
 
 </p>
 
