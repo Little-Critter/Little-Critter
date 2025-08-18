@@ -12,7 +12,9 @@ If you're a bioessentialist or a christian moralist I'll probably make fun of yo
 <p align="center">
 I like Madoka, Pokemon, Touhou, Made in Abyss, my lil sis (found incest) (very cool and hot :3)
 Also a fan of mlp, saya no uta, voice synth (miku, teto, etc), 2000-2010s internet stuff, anime girls, furries.
+</p>
 
+<p align="center">
 I'm open to talking about absolutely anything
 Feel free to copy my skins or be inspired by them
 </p>
