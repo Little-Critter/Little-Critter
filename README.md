@@ -31,12 +31,9 @@ Feel free to copy my skins or be inspired by them
 <img src="https://adriansblinkiecollection.neocities.org/b/stamps/piracyisCOOL.gif" alt="stamp0"/>
 <img src="https://adriansblinkiecollection.neocities.org/stamps/d1.gif" alt="stamp1"/>
 <img src="https://adriansblinkiecollection.neocities.org/stamps/d85.png" alt="stamp2"/>
-
 </p>
 
 <p align="center">
-<img src="![Uploading image.png…]()
-" alt="pixel0"/>
-
+<img src="https://gligar.neocities.org/vappycard.png" alt="stamp3"/>
+<img src="https://pixelsafari.neocities.org/stamps/bunny6.gif" alt="stamp4"/>
 </p>
-
